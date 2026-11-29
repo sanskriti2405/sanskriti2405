@@ -25,6 +25,8 @@
 
 **87% accuracy · 0.93 ROC-AUC · 0.79 pixel F1 · ~2 s per page on CPU**, measured on document designs never seen in training.
 
+**[▶ Try the live demo](https://docuguard-sanskriti.streamlit.app)**: pick an example document and see what was changed and how.
+
 - Built a **synthetic forgery generator** that imitates a careful human forger, covering retype, copy-move, splice, erasure and insertion.
 - Designed a **0.8M-parameter ForensicUNet** that reads noise residuals and JPEG-ghost channels at full resolution. It is exported to **ONNX** and runs on a laptop.
 - Combined it with **OCR + arithmetic checks** (qty × price = amount, marks → total) and **gradient boosting / random forest** stages.
@@ -36,11 +38,11 @@
 
 ### 🛠️ Projects
 
-| Project | What it does | Result | Stack |
-|---|---|---|---|
-| [**DocuGuard**](https://github.com/sanskriti2405/docuguard) | Explainable forgery detection for scanned documents | 87% acc · 0.93 AUC on unseen templates | PyTorch · OpenCV · ONNX · scikit-learn |
-| [**Deepfake Video Detection**](https://github.com/sanskriti2405/deepfake-video-detection) | MTCNN face extraction + DenseNet121 on FaceForensics++ *(team project, compared with ResNet50 and VGG19)* | 94.8% acc · 0.989 AUC (DenseNet121) | TensorFlow · OpenCV · MTCNN |
-| [**Traffic Sign Recognition**](https://github.com/sanskriti2405/traffic-sign-recognition-cnn) | Custom 231K-parameter CNN for 43 GTSRB classes, with a Gradio demo | 99.3% hold-out accuracy | TensorFlow · OpenCV · Gradio |
+| Project | What it does | Result | Live demo | Stack |
+|---|---|---|---|---|
+| [**DocuGuard**](https://github.com/sanskriti2405/docuguard) | Explainable forgery detection for scanned documents | 87% acc · 0.93 AUC on unseen templates | [▶ Try it](https://docuguard-sanskriti.streamlit.app) | PyTorch · OpenCV · ONNX · scikit-learn |
+| [**Deepfake Video Detection**](https://github.com/sanskriti2405/deepfake-video-detection) | MTCNN face extraction + DenseNet121 on FaceForensics++ *(team project, compared with ResNet50 and VGG19)* | 94.8% acc · 0.989 AUC (DenseNet121) | [▶ Try it](https://deepfake-detector-sanskriti.streamlit.app) | TensorFlow · OpenCV · MTCNN |
+| [**Traffic Sign Recognition**](https://github.com/sanskriti2405/traffic-sign-recognition-cnn) | Custom 231K-parameter CNN for 43 GTSRB classes, with a Gradio demo | 99.3% hold-out accuracy | [▶ Try it](https://traffic-signs-sanskriti.streamlit.app) | TensorFlow · OpenCV · Gradio |
 
 ---
 
